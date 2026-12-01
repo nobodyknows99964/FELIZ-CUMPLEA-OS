@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feliz cumpleaños, Camila 💜</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#fff1f7;--bg2:#ecdcff;--ink:#3a1650;--soft:#7a3f9a;--accent:#b3267a;--h1:#ff5c9a;--h2:#a64dff;--glow:rgba(255,92,154,.45);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#190a2b;--bg2:#3d1463;--ink:#fbeeff;--soft:#d8bbf0;--accent:#ff9cc8;--h1:#ff6fa8;--h2:#b66cff;--glow:rgba(255,111,168,.5)}}
+:root[data-theme="dark"]{--bg1:#190a2b;--bg2:#3d1463;--ink:#fbeeff;--soft:#d8bbf0;--accent:#ff9cc8;--h1:#ff6fa8;--h2:#b66cff;--glow:rgba(255,111,168,.5)}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;height:100%;overflow-x:hidden;text-align:center;color:var(--ink);background:var(--bg1);background-image:linear-gradient(165deg,var(--bg1),var(--bg2));background-attachment:fixed;font-family:'Quicksand',system-ui,-apple-system,'Segoe UI',sans-serif}
+main{position:relative;z-index:2;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:28px 22px 48px}
+h1{margin:0;font-family:'Dancing Script','Brush Script MT',cursive;font-weight:700;font-size:clamp(2.1rem,9vw,3.6rem);line-height:1.1;background:linear-gradient(90deg,var(--h1),var(--h2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 span{display:block;font-size:1.3em}
+#heart{all:unset;cursor:pointer;display:grid;place-items:center;width:clamp(150px,48vw,230px);aspect-ratio:1;border-radius:50%;-webkit-tap-highlight-color:transparent}
+#heart:focus-visible{outline:3px solid var(--h2);outline-offset:6px}
+#heart svg{width:100%;overflow:visible;filter:drop-shadow(0 0 22px var(--glow)) drop-shadow(0 10px 20px var(--glow));animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,56%,100%{transform:scale(1)}12%{transform:scale(1.13)}24%{transform:scale(1)}38%{transform:scale(1.08)}}
+.hint{margin:0;font-weight:600;color:var(--soft);animation:nudge 2s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(-5px)}}
+.msg{display:none;flex-direction:column;align-items:center;gap:1.1em;max-width:30rem;scroll-margin-top:16px;font-size:clamp(1.02rem,3.8vw,1.18rem);line-height:1.75;font-weight:500}
+.msg.show{display:flex}
+.msg>*{margin:0;opacity:0}
+.msg.show>*{animation:fade 1s ease forwards;animation-delay:calc(var(--i)*1.4s)}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.lead{font-family:'Dancing Script','Brush Script MT',cursive;font-size:1.7em;line-height:1.35;font-weight:600;color:var(--accent)}
+.end{font-size:1.7em;letter-spacing:.25em;padding-left:.25em}
+#again{all:unset;cursor:pointer;display:inline-block;padding:.7em 1.5em;border-radius:999px;color:#fff;font-weight:600;font-size:1rem;background:linear-gradient(90deg,#d6246e,#8f2ee0);-webkit-tap-highlight-color:transparent}
+#again:focus-visible{outline:3px solid var(--h2);outline-offset:4px}
+#sky,#fx,#rain,#aura{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#sky{z-index:1;overflow:hidden}
+#fx{z-index:5}
+.fl{position:absolute;bottom:-40px;opacity:0;animation:rise linear forwards}
+@keyframes rise{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.7}100%{transform:translate(var(--dx),-112vh) rotate(var(--r));opacity:0}}
+#rain{z-index:6;overflow:hidden}
+.rn{position:absolute;top:-48px;opacity:0;filter:drop-shadow(0 0 6px rgba(255,92,154,.7));animation:fall linear forwards}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.95}100%{transform:translate(var(--dx),calc(100vh + 96px)) rotate(var(--r));opacity:.9}}
+#aura{z-index:4}
+#aura.on{animation:aura 5s ease-in-out forwards}
+@keyframes aura{0%{box-shadow:inset 0 0 0 0 rgba(255,92,154,0),inset 0 0 0 0 rgba(255,160,200,0)}40%{box-shadow:inset 0 0 12vmax 8vmax rgba(255,92,154,.55),inset 0 0 26vmax 12vmax rgba(255,160,200,.28)}75%{box-shadow:inset 0 0 16vmax 12vmax rgba(255,92,154,.5),inset 0 0 34vmax 18vmax rgba(255,160,200,.3)}100%{box-shadow:inset 0 0 20vmax 16vmax rgba(255,92,154,0),inset 0 0 40vmax 22vmax rgba(255,160,200,0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.msg>*{opacity:1}#aura.on{box-shadow:inset 0 0 12vmax 8vmax rgba(255,92,154,.55),inset 0 0 26vmax 12vmax rgba(255,160,200,.28)}}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="aura" aria-hidden="true"></div>
+<div id="rain" aria-hidden="true"></div>
+<main>
+  <h1>¡Feliz cumpleaños,<span>Camila!</span></h1>
+  <button id="heart" aria-label="Toca el corazón para abrir tu mensaje">
+    <svg viewBox="0 0 32 29.6" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--h1)"/><stop offset="1" style="stop-color:var(--h2)"/></linearGradient></defs>
+      <path fill="url(#g)" d="M23.6 0c-3.4 0-6.3 2.7-7.6 5.6C14.7 2.7 11.8 0 8.4 0 3.8 0 0 3.8 0 8.4c0 9.4 9.5 11.9 16 21.2 6.1-9.3 16-12.1 16-21.2C32 3.8 28.2 0 23.6 0z"/>
+      <path d="M6.6 5.2C4.6 6 3.4 8 3.4 10.2" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </svg>
+  </button>
+  <p class="hint" id="hint">Toca el corazón 💜</p>
+  <div class="msg" id="msg">
+    <p class="lead" style="--i:0">Te amo, te amo en todos los universos, porque eres mi camino y siempre voy a querer que tú seas mi camino.</p>
+    <p style="--i:1">Te prometo que protegeré a lo único que le da sentido a mi vida, te voy a proteger como sea.</p>
+    <p style="--i:2">Y me encanta el hecho de que tus locuras van con mis locuras, pues eres mi tristeza, mi esperanza sobre todas las dificultades.</p>
+    <p style="--i:3">Pero sobre todo esto, eres mi amor, la única mujer que amo en este mundo, y no pararía de enamorarme de ti todos los días…</p>
+    <p style="--i:4">No pienso volver a dejarte. Hay un baile pendiente, un baile que nos hará dignos de estar juntos hasta que la muerte nos separe.</p>
+    <p class="end" style="--i:5">☆🤍💜☆</p>
+    <button id="again" style="--i:6">💗 Más amor</button>
+  </div>
+</main>
+<script>
+const $=s=>document.querySelector(s),sky=$('#sky'),cv=$('#fx'),ctx=cv.getContext('2d'),heart=$('#heart'),msg=$('#msg'),hint=$('#hint');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,D,parts=[],raf=0;
+function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;ctx.setTransform(D,0,0,D,0,0)}
+size();addEventListener('resize',size);
+const COL=['#ff5c9a','#c084fc','#a64dff','#ffd1e8','#ffffff','#ffd166'];
+function burst(x,y,n=120){
+  if(calm)return;
+  for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,s=4+Math.random()*9;
+    parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-5,w:6+Math.random()*7,h:4+Math.random()*5,r:Math.random()*6,vr:(Math.random()-.5)*.4,c:COL[i%COL.length],life:1,round:Math.random()<.3})}
+  if(!raf)raf=requestAnimationFrame(tick)
+}
+function tick(){
+  ctx.clearRect(0,0,W,H);
+  parts=parts.filter(p=>p.life>0&&p.y<H+20);
+  for(const p of parts){
+    p.vx*=.985;p.vy=p.vy*.985+.28;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.life-=.006;
+    ctx.save();ctx.globalAlpha=Math.max(p.life,0);ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;
+    if(p.round){ctx.beginPath();ctx.arc(0,0,p.h/1.5,0,7);ctx.fill()}else ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);
+    ctx.restore()
+  }
+  raf=parts.length?requestAnimationFrame(tick):0
+}
+const EM=['💜','🤍','💗','✨','☆'];
+function float(x){
+  if(calm||document.hidden||sky.childElementCount>26)return;
+  const e=document.createElement('span');
+  e.className='fl';e.textContent=EM[Math.random()*EM.length|0];
+  e.style.cssText='left:'+(x==null?Math.random()*100:x)+'%;font-size:'+(13+Math.random()*22)+'px;animation-duration:'+(7+Math.random()*7)+'s;--dx:'+((Math.random()-.5)*120)+'px;--r:'+((Math.random()-.5)*50)+'deg';
+  e.addEventListener('animationend',()=>e.remove());
+  sky.append(e)
+}
+setInterval(()=>float(),650);
+heart.addEventListener('click',()=>{
+  const r=heart.getBoundingClientRect();
+  burst(r.left+r.width/2,r.top+r.height/2);
+  for(let i=0;i<8;i++)float(30+Math.random()*40);
+  hint.hidden=true;
+  if(!msg.classList.contains('show')){
+    msg.classList.add('show');
+    setTimeout(()=>msg.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'}),400)
+  }
+});
+const LOVE=['💗','💖','💕','💜','🤍'];
+function loveRain(n=48){
+  const layer=$('#rain');
+  if(calm||layer.childElementCount>120)return;
+  for(let i=0;i<n;i++){
+    const e=document.createElement('span');
+    e.className='rn';e.textContent=LOVE[Math.random()*LOVE.length|0];
+    e.style.cssText='left:'+Math.random()*100+'%;font-size:'+(16+Math.random()*20)+'px;animation-duration:'+(3.5+Math.random()*3)+'s;animation-delay:'+Math.random()*2.5+'s;--dx:'+((Math.random()-.5)*80)+'px;--r:'+((Math.random()-.5)*60)+'deg';
+    e.addEventListener('animationend',()=>e.remove());
+    layer.append(e)
+  }
+}
+function loveAura(){
+  const a=$('#aura');
+  a.classList.remove('on');void a.offsetWidth;a.classList.add('on');
+  clearTimeout(loveAura.t);loveAura.t=setTimeout(()=>a.classList.remove('on'),calm?2500:5200)
+}
+$('#again').addEventListener('click',()=>{loveAura();loveRain()});
+setTimeout(()=>burst(W/2,H*.38,100),500);
+</script>
+</body>
+</html>
